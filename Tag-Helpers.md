@@ -1,9 +1,9 @@
 `Coda.WebCore` adds a few tag helpers to assist in some basic development tasks.
 
 # Getting Started
-To get started with Coda's tag helpers, add the following line to your `_ViewImports.cshtml` file:
+To get started with Coda's tag helpers, add the NuGet Package (`Coda.WebCore`) and then add the following line to your `_ViewImports.cshtml` file:
 
-    @addTagHelpers *, Coda.WebCore
+    @addTagHelper *, Coda.WebCore
 
 # Tag Helpers
 ## Active If Route [`<li>`]
