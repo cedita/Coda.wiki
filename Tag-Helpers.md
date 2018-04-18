@@ -38,12 +38,21 @@ An example utilising Coda's tag helpers is below:
 
     <ul class="navbar-nav mr-auto">
         <li class="nav-item" active-if-controller="Home">
-            <a class="nav-link" asp-area="" asp-controller="Home" asp-action="Index">Home <span remove-if-controller="Home" remove-if-mode="Negated" class="sr-only">(current)</span></a>
+            <a class="nav-link" asp-area="" asp-controller="Home" asp-action="Index">
+                Home
+                <span remove-if-controller="Home" remove-if-mode="Negated" class="sr-only">(current)</span>
+            </a>
         </li>
         <li class="nav-item" active-if-controller="Account">
-            <a class="nav-link" asp-area="" asp-controller="Account" asp-action="Index">Account <span remove-if-controller="Account" remove-if-mode="Negated" class="sr-only">(current)</span></a>
+            <a class="nav-link" asp-area="" asp-controller="Account" asp-action="Index">
+                Account
+                <span remove-if-controller="Account" remove-if-mode="Negated" class="sr-only">(current)</span>
+            </a>
         </li>
         <li class="nav-item" active-if-area="Payments">
-            <a class="nav-link" asp-area="Management" asp-controller="Home" asp-action="Index">Management <span remove-if-area="Management" remove-if-mode="Negated" class="sr-only">(current)</span></a>
+            <a class="nav-link" asp-area="Management" asp-controller="Home" asp-action="Index">
+                Management
+                <span remove-if-area="Management" remove-if-mode="Negated" class="sr-only">(current)</span>
+            </a>
         </li>
     </ul>
